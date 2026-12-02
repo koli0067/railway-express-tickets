@@ -1,7 +1,10 @@
+import HeroSection from "@/components/home/HeroSection";
 
 
 export default function Page() {
   return (
-    <div></div>
+    <div>
+      <HeroSection></HeroSection>
+    </div>
   )
 }
